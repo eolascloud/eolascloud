@@ -57,7 +57,7 @@ Complete, open-source products made with the SDKs. Use them as they are, or as a
 
 <a href="https://github.com/eolascloud/eolas-chatbot-wordpress"><img src="images/project-chatbot.webp" alt="Eolas Chatbot: AI chat and live calls for WordPress and WooCommerce" width="100%"></a>
 
-<img src="images/project-touch.webp" alt="Eolas Touch, coming soon: a small friend for your desk that talks, listens and runs your workflows, on an ESP32" width="100%">
+<img src="images/project-touch.webp" alt="Eolas Touch, coming soon: a small friend for your desk that talks, listens and runs your workflows, on an ESP32. White body with orange details, in its charging dock and out of it" width="100%">
 
 ## Describe a change, and Eolas makes it
 
