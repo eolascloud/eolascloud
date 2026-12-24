@@ -24,6 +24,8 @@ Build the workflow once, then run it from your own code. These are open source:
 <p align="center">
   <a href="https://github.com/eolascloud/workflow-sdk-js"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-js-dark.svg"><img src="images/card-js-light.svg" alt="JavaScript SDK: live runs, voice and webhooks in any JS app" width="274"></picture></a>
   <a href="https://github.com/eolascloud/workflow-sdk-php"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-php-dark.svg"><img src="images/card-php-light.svg" alt="PHP SDK: run workflows from your server, safely" width="274"></picture></a>
+  <a href="https://github.com/eolascloud/workflow-sdk-flutter"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-flutter-dark.svg"><img src="images/card-flutter-light.svg" alt="Flutter SDK: for phone, desktop and web apps, with voice" width="274"></picture></a>
+  <a href="https://github.com/eolascloud/workflow-sdk-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-rust-dark.svg"><img src="images/card-rust-light.svg" alt="Rust SDK: for servers, tools and desktop apps" width="274"></picture></a>
   <a href="https://github.com/eolascloud/eolas-chatbot-wordpress"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-wordpress-dark.svg"><img src="images/card-wordpress-light.svg" alt="WordPress chatbot: AI chat and live calls for your site or shop" width="274"></picture></a>
 </p>
 
