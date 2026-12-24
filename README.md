@@ -17,17 +17,19 @@
   <img src="images/workflow-light.svg" alt="A workflow: a new email arrives, code checks it, AI decides if it's a refund, you approve, the reply is sent." width="100%">
 </picture>
 
-## Add Eolas to your app
+## SDKs
 
-Build the workflow once, then run it from your own code. These are open source:
+Build the workflow once, then run it from your own code. Stream text, answer questions and hold live voice calls. All open source.
 
-<p align="center">
-  <a href="https://github.com/eolascloud/workflow-sdk-js"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-js-dark.svg"><img src="images/card-js-light.svg" alt="JavaScript SDK: live runs, voice and webhooks in any JS app" width="274"></picture></a>
-  <a href="https://github.com/eolascloud/workflow-sdk-php"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-php-dark.svg"><img src="images/card-php-light.svg" alt="PHP SDK: run workflows from your server, safely" width="274"></picture></a>
-  <a href="https://github.com/eolascloud/workflow-sdk-flutter"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-flutter-dark.svg"><img src="images/card-flutter-light.svg" alt="Flutter SDK: for phone, desktop and web apps, with voice" width="274"></picture></a>
-  <a href="https://github.com/eolascloud/workflow-sdk-rust"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-rust-dark.svg"><img src="images/card-rust-light.svg" alt="Rust SDK: for servers, tools and desktop apps" width="274"></picture></a>
-  <a href="https://github.com/eolascloud/eolas-chatbot-wordpress"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-wordpress-dark.svg"><img src="images/card-wordpress-light.svg" alt="WordPress chatbot: AI chat and live calls for your site or shop" width="274"></picture></a>
-</p>
+| | SDK | For |
+|---|---|---|
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-javascript-dark.svg"><img src="images/logo-javascript-light.svg" alt="" width="24" height="24"></picture> | **[JavaScript](https://github.com/eolascloud/workflow-sdk-js)** | Websites, Node.js servers and bots |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-flutter-dark.svg"><img src="images/logo-flutter-light.svg" alt="" width="24" height="24"></picture> | **[Flutter](https://github.com/eolascloud/workflow-sdk-flutter)** | Apps for phones, computers and the web, and Dart servers |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-php-dark.svg"><img src="images/logo-php-light.svg" alt="" width="24" height="24"></picture> | **[PHP](https://github.com/eolascloud/workflow-sdk-php)** | Websites, Laravel and WordPress |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-rust-dark.svg"><img src="images/logo-rust-light.svg" alt="" width="24" height="24"></picture> | **[Rust](https://github.com/eolascloud/workflow-sdk-rust)** | Servers, command-line tools and desktop apps |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-espressif-dark.svg"><img src="images/logo-espressif-light.svg" alt="" width="24" height="24"></picture> | **ESP32** | Small gadgets with a screen, a microphone or a button. *Coming soon* |
+
+For example, from Node.js:
 
 ```bash
 npm install @eolas.cloud/workflow-sdk
@@ -48,6 +50,14 @@ client.close();
 ```
 
 [Get your URL and secret](https://eolas.cloud/docs/live-connections#turning-it-on), or [read the full guide](https://eolas.cloud/docs/live-connections).
+
+## Projects
+
+Complete, open-source products made with the SDKs. Use them as they are, or as a start for your own.
+
+<a href="https://github.com/eolascloud/eolas-chatbot-wordpress"><img src="images/project-chatbot.webp" alt="Eolas Chatbot: AI chat and live calls for WordPress and WooCommerce" width="100%"></a>
+
+<img src="images/project-touch.webp" alt="Eolas Touch, coming soon: a small friend for your desk that talks, listens and runs your workflows, on an ESP32" width="100%">
 
 ## Describe a change, and Eolas makes it
 
