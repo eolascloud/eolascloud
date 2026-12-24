@@ -27,7 +27,7 @@ Build the workflow once, then run it from your own code. Stream text, answer que
 | <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-flutter-dark.svg"><img src="images/logo-flutter-light.svg" alt="" width="24" height="24"></picture> | **[Flutter](https://github.com/eolascloud/workflow-sdk-flutter)** | Apps for phones, computers and the web, and Dart servers |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-php-dark.svg"><img src="images/logo-php-light.svg" alt="" width="24" height="24"></picture> | **[PHP](https://github.com/eolascloud/workflow-sdk-php)** | Websites, Laravel and WordPress |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-rust-dark.svg"><img src="images/logo-rust-light.svg" alt="" width="24" height="24"></picture> | **[Rust](https://github.com/eolascloud/workflow-sdk-rust)** | Servers, command-line tools and desktop apps |
-| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-espressif-dark.svg"><img src="images/logo-espressif-light.svg" alt="" width="24" height="24"></picture> | **ESP32** | Small gadgets with a screen, a microphone or a button. *Coming soon* |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="images/logo-espressif-dark.svg"><img src="images/logo-espressif-light.svg" alt="" width="24" height="24"></picture> | **[ESP32](https://github.com/eolascloud/workflow-sdk-esp32)** | Sensors, buttons, cameras and voice gadgets, with Arduino or PlatformIO |
 
 For example, from Node.js:
 
