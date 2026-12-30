@@ -1,4 +1,4 @@
-<a href="https://eolas.cloud"><img src="images/banner.svg" alt="Eolas: AI that does the job the same way, every time." width="100%"></a>
+<a href="https://eolas.cloud"><img src="images/banner.svg" alt="Eolas Cloud: AI that does the job the same way, every time." width="100%"></a>
 
 <p align="center">
   <a href="https://eolas.cloud"><b>Website</b></a> &nbsp;·&nbsp;
@@ -8,7 +8,7 @@
   <a href="https://www.instagram.com/eolas.cloud"><b>Instagram</b></a>
 </p>
 
-**A prompt can answer differently every time. Code never changes, but it can't read a messy email.** Eolas connects both on one canvas: AI where the job needs judgement, exact steps for everything that has to be right, and your approval wherever you want it.
+**A prompt can answer differently every time. Code never changes, but it can't read a messy email.** Eolas Cloud connects both on one canvas: AI where the job needs judgement, exact steps for everything that has to be right, and your approval wherever you want it.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="images/workflow-phone-dark.svg">
@@ -55,15 +55,15 @@ client.close();
 
 Complete, open-source products made with the SDKs. Use them as they are, or as a start for your own.
 
-<a href="https://github.com/eolascloud/eolas-chatbot-wordpress"><img src="images/project-chatbot.webp" alt="Eolas Chatbot: AI chat and live calls for WordPress and WooCommerce" width="100%"></a>
+<a href="https://github.com/eolascloud/eolas-chatbot-wordpress"><img src="images/project-chatbot.webp" alt="Eolas Cloud Chatbot: AI chat and live calls for WordPress and WooCommerce" width="100%"></a>
 
-<img src="images/project-touch.webp" alt="Eolas Touch, coming soon: a small friend for your desk that talks, listens and runs your workflows, on an ESP32. White body with orange details, in its charging dock and out of it" width="100%">
+<img src="images/project-touch.webp" alt="Eolas Cloud Touch, coming soon: a small friend for your desk that talks, listens and runs your workflows, on an ESP32. White body with orange details, in its charging dock and out of it" width="100%">
 
-## Describe a change, and Eolas makes it
+## Describe a change, and Eolas Cloud makes it
 
-Build by hand, or tell Eolas Assist what you want. It edits the workflow, explains what it did, and waits for your review.
+Build by hand, or tell Eolas Cloud Assist what you want. It edits the workflow, explains what it did, and waits for your review.
 
-<a href="https://eolas.cloud"><img src="images/app.webp" alt="The Eolas app: a support workflow on the canvas, with Eolas Assist adding a Slack alert for urgent messages" width="100%"></a>
+<a href="https://eolas.cloud"><img src="images/app.webp" alt="The Eolas Cloud app: a support workflow on the canvas, with Eolas Cloud Assist adding a Slack alert for urgent messages" width="100%"></a>
 
 ## Start free
 
