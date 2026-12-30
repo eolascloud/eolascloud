@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://eolas.cloud"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://eolas.cloud/docs/"><b>Docs</b></a> &nbsp;·&nbsp;
-  <a href="https://eolas.cloud/store/"><b>Workflow store</b></a> &nbsp;·&nbsp;
+  <a href="https://eolas.cloud/templates/"><b>Templates</b></a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/@eolascloud"><b>YouTube</b></a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/eolas.cloud"><b>Instagram</b></a>
 </p>
@@ -49,7 +49,7 @@ console.log(finalOutput);
 client.close();
 ```
 
-[Get your URL and secret](https://eolas.cloud/docs/live-connections#turning-it-on), or [read the full guide](https://eolas.cloud/docs/live-connections).
+[Get your URL and secret](https://eolas.cloud/docs/live-connections#turning-it-on), or [compare the SDKs](https://eolas.cloud/docs/sdks).
 
 ## Projects
 
@@ -68,7 +68,7 @@ Build by hand, or tell Eolas Cloud Assist what you want. It edits the workflow, 
 ## Start free
 
 1. [Create your account](https://eolas.cloud/account#signup). No card needed.
-2. Describe a job, or start from the [workflow store](https://eolas.cloud/store/).
+2. Describe a job, or start from a free [template](https://eolas.cloud/templates/).
 3. Run it, and see what every step did.
 
 Questions? [Contact support](https://eolas.cloud/support).
